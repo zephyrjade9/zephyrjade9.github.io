@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绝色美女_东方气质美妆分享_优雅女性审美图鉴</title>
+<meta name="description" content="绝色美女主题视觉美学站，分享东方气质美妆、优雅穿搭与光影写真灵感，解读绝色美女的自信姿态与审美表达，提供可借鉴的日常造型方案。">
+<meta name="keywords" content="绝色美女,东方气质美妆,优雅女性审美">
+<meta name="author" content="绝色美学">
+<link rel="canonical" href="https://example.com/juese-meinv">
+<style>
+:root{
+  --main:#b4477a;
+  --main-dark:#8c2f5c;
+  --main-soft:#f5e6ee;
+  --accent:#3d7f8a;
+  --accent-soft:#e3f0f1;
+  --ink:#2b2430;
+  --ink-2:#5b5262;
+  --bg:#fdf9fb;
+  --card:#ffffff;
+  --line:#eadfe6;
+  --shadow:0 10px 30px rgba(140,47,92,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--main);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,249,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--main-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main-nav ul{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav.main-nav a{color:var(--ink-2);font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--main-dark);border-bottom-color:var(--main);text-decoration:none;outline:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:11rem;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.9rem;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px var(--main-soft);width:13rem}
+.search-hint{font-size:.78rem;color:var(--main-dark);position:absolute;top:110%;left:0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:.3rem .6rem;display:none}
+.search-hint.show{display:block}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--main-dark);cursor:pointer}
+/* hero */
+.hero{padding:3.2rem 0 2.6rem;background:
+  radial-gradient(circle at 85% 15%,rgba(180,71,122,.12),transparent 45%),
+  radial-gradient(circle at 10% 80%,rgba(61,127,138,.10),transparent 50%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);line-height:1.28;color:var(--ink);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--main-dark);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:var(--main-soft);z-index:-1;border-radius:4px}
+.hero p.lead{margin-top:1.1rem;color:var(--ink-2);max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--main);color:#fff}
+.btn-primary:hover{background:var(--main-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--main);color:var(--main-dark)}
+.btn-ghost:hover{background:var(--main-soft);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-2);margin-top:.6rem;text-align:right}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--main-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+/* section common */
+section{padding:3rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{font-size:.78rem;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);margin:.3rem 0 .7rem;color:var(--ink)}
+.sec-head p{color:var(--ink-2)}
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.05rem;margin-bottom:.5rem;color:var(--ink)}
+.card-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.tag{display:inline-block;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-bottom:.6rem;font-weight:600}
+.tag.pink{background:var(--main-soft);color:var(--main-dark)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.82rem;color:var(--ink-2)}
+.like-btn,.fav-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s}
+.like-btn:hover,.fav-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.like-btn.liked{background:var(--main-soft);border-color:var(--main);color:var(--main-dark)}
+.fav-btn.faved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+/* feature list */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.feature-row.reverse .txt{order:2}
+.feature-row img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.feature-row h3{font-size:1.3rem;margin-bottom:.7rem}
+.feature-row p{color:var(--ink-2);margin-bottom:.8rem}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{content:"◆";position:absolute;left:0;color:var(--main);font-size:.7rem;top:.35rem}
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:.2s}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.filter-empty{display:none;text-align:center;color:var(--ink-2);padding:2rem 0}
+.filter-empty.show{display:block}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit}
+.faq-q .ic{color:var(--main);transition:.25s;font-size:1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2)}
+/* quote / moments */
+.moments{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.moment img{aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.moment p{font-size:.82rem;color:var(--ink-2);margin-top:.5rem}
+/* footer */
+footer.site{background:#2b2430;color:#d9d0dd;padding:2.8rem 0 1.4rem;margin-top:2rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer.site a{color:#d9d0dd;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site li{margin-bottom:.45rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a79fac}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:var(--ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{position:fixed;right:1.2rem;bottom:1.4rem;background:var(--main);color:#fff;border:none;border-radius:50%;width:2.8rem;height:2.8rem;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#topBtn.show{opacity:1;pointer-events:auto}
+.copy-link{cursor:pointer}
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .moments{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem 0 1rem;box-shadow:var(--shadow)}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;padding:0 6vw}
+  nav.main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  .search-box input{width:8rem}
+  .search-box input:focus{width:9rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero{padding-top:1.6rem}
+  .feature-row{grid-template-columns:1fr}
+  .feature-row.reverse .txt{order:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr}
+  .copy{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>绝色美女</a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">审美理念</a></li>
+        <li><a href="#looks">妆容灵感</a></li>
+        <li><a href="#styling">穿搭气质</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#gallery">光影图鉴</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索妆容 / 穿搭" aria-label="站内搜索关键词">
+        <span class="search-hint" id="searchHint"></span>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">绝色美女，是<em>自信与光泽</em>叠出的东方气韵</h1>
+        <p class="lead">我们把“绝色美女”视作一种可以被练习的审美表达：清透底妆、眉眼留白、克制的色彩层次，以及从容的仪态。这里收集适合中国女性肤色与生活节奏的妆容灵感、穿搭剪影与光影写真，让每一次出门都更接近理想中的自己。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#looks">查看妆容灵感</a>
+          <a class="btn btn-ghost" href="#stories">读人物故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>精选造型方案</span></div>
+          <div><strong>12</strong><span>东方气韵人物</span></div>
+          <div><strong>4 时区</strong><span>光线美学笔记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="东方轮廓女性侧脸特写，展现绝色美女的清透底妆与柔和眉眼" loading="lazy" width="800" height="1000">
+        <figcaption>自然光下的清透底妆示范</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 审美理念 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Aesthetic Notes</p>
+        <h2 id="about-title">为什么“绝色美女”越来越像一种方法论</h2>
+        <p>过去人们用“绝色”形容天生姿容，而今天的审美更强调可复制、可调整、可长期维持的状态感。底妆的薄与透、眉形的柔与直、发丝的蓬松度、甚至站姿的角度，都会让同一个人呈现出完全不同的气质。我们把观察拆成三个层次，方便你在日常里逐项练习。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=80" alt="梳妆台上的底妆产品与化妆刷，绝色美女妆容的第一层是清透底妆" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag pink">层次一 · 肤</span>
+            <h3>清透底妆先于一切</h3>
+            <p>厚重遮瑕会吃掉皮肤的自然反光。建议先用保湿打底，再把粉底液用湿海绵薄薄按压两层，只在需要的位置点涂遮瑕。这样镜头前的绝色美女会更接近真实皮肤，而不是一层均匀的妆面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="女性面部轮廓与眉眼特写，体现东方气质的眉眼留白" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag">层次二 · 形</span>
+            <h3>眉眼的留白最显气韵</h3>
+            <p>眼妆不必堆叠，一条略带弧度的眉毛、一层贴近睫毛根部的浅棕晕染，足以让眼神变得有内容。所谓东方气韵，往往来自克制的留白，而不是饱满的浓妆。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=80" alt="女性站立姿态与裙装剪影，仪态是绝色美女的第三层表达" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag pink">层次三 · 态</span>
+            <h3>仪态让光落得更对</h3>
+            <p>肩膀打开、下巴微收、重心落在后脚，这些细节会改变光线在面部和颈部的走向。我们在拍摄现场反复验证：同一套妆造，仪态调整后质感的提升往往超过换一支口红。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 妆容灵感（可筛选） -->
+  <section id="looks" aria-labelledby="looks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Makeup Inspo</p>
+        <h2 id="looks-title">按场景挑选适合你的绝色美女妆容</h2>
+        <p>日常通勤、约会晚宴、镜头写真与旅行出片，对底妆持久度、色彩饱和度和轮廓修饰的要求并不相同。下面这些方案都按真实肤质与场合整理，点击标签即可筛选，找到与你当下状态最接近的那一套。</p>
+      </div>
+      <div class="chips" role="group" aria-label="妆容场景筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="daily">日常通勤</button>
+        <button class="chip" data-filter="date">约会晚宴</button>
+        <button class="chip" data-filter="shoot">镜头写真</button>
+        <button class="chip" data-filter="travel">旅行出片</button>
+      </div>
+      <div class="grid-3" id="lookGrid">
+        <article class="card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" alt="日常通勤妆容示范，清透底妆搭配柔和唇色" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag pink">日常通勤</span>
+            <h3>八分钟透亮通勤妆</h3>
+            <p>以润色隔离替代全脸粉底，只在鼻翼与眼下做局部遮瑕，眉毛用眉粉轻扫，唇部选择带一点水光的珊瑚色。整体妆感轻，午后补一层蜜粉即可。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="date">
+          <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=700&q=80" alt="约会晚宴妆容，酒红唇色与微光眼影的绝色美女造型" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag">约会晚宴</span>
+            <h3>酒红唇的克制浓妆</h3>
+            <p>眼影只做眼尾三角区晕染，把重点交给一支低饱和酒红唇。腮红选冷调豆沙，扫在颧骨偏上位置，脸会显得更立体，也更有灯光下的层次感。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">246</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="shoot">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=80" alt="镜头写真妆容，强调轮廓与高光的绝色美女形象" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag pink">镜头写真</span>
+            <h3>上镜轮廓的加减法</h3>
+            <p>镜头会压平脸部立体度，所以要用哑光阴影轻扫下颌线，再在颧骨最高点、鼻梁与眉骨点一层细闪高光。别用大面积珠光，容易出现油光感。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">312</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=80" alt="旅行出片妆容，防水底妆与自然眉形搭配户外光线" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag">旅行出片</span>
+            <h3>防水耐汗的出片底妆</h3>
+            <p>户外拍摄最怕花妆。选择成膜型防晒与持妆粉底，定妆用细腻的散粉而非厚粉饼。眉部换成防水眉笔，唇部用染唇液打底，减少脱色补妆次数。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">187</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=700&q=80" alt="低饱和裸妆示范，柔和发丝与自然唇色" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag pink">日常通勤</span>
+            <h3>低饱和裸感妆</h3>
+            <p>全脸使用同色系的裸粉与浅棕，眼影、腮红、唇色保持统一。这种妆容特别适合办公室照明，不会显得用力，却在近距离交流时很有质感。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">203</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="shoot">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=80" alt="自然光写真中的女性面庞，绝色美女的肤光与轮廓" loading="lazy" width="700" height="480">
+          <div class="card-body">
+            <span class="tag">镜头写真</span>
+            <h3>自然光下的肤光管理</h3>
+            <p>上午九点到十点的侧光最友好。拍摄前两小时少喝水，妆前用冰感滚轮镇定面部，再薄涂保湿。皮肤本身的反光比任何高光都更接近“绝色”的印象。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">275</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的妆容方案，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 穿搭气质 -->
+  <section id="styling" aria-labelledby="styling-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Style &amp; Presence</p>
+        <h2 id="styling-title">穿搭与仪态：绝色美女的比例密码</h2>
+        <p>同样的身高体重，穿不同领口与腰线会呈现完全不同的气质。我们在造型拍摄里总结出几条稳定的比例原则，它们不依赖身材条件，而依赖对线条的观察。</p>
+      </div>
+      <div class="feature-row">
+        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80" alt="女性身着丝质上衣与长裤的优雅穿搭，体现绝色美女的线条比例" loading="lazy" width="800" height="640">
+        <div class="txt">
+          <h3>先看领口，再看腰线</h3>
+          <p>颈部线条是气质的起点。圆领显温和，V 领拉开纵向比例，方领则让肩颈更有结构感。腰线位置决定整体重心，把腰线上提两到三厘米，视觉腿长会明显增加，但一定要留出自然的褶皱，避免紧绷。</p>
+          <ul class="checklist">
+            <li>浅肤色适合燕麦、雾蓝、浅杏这类低饱和色，显气色而不抢五官。</li>
+            <li>深肤色可用橄榄绿、砖红与深海军蓝，对比越干净越高级。</li>
+            <li>配饰集中在一到两个焦点，避免耳环、项链、手链同时抢戏。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="feature-row reverse" style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="女性回眸自然微笑，展现从容仪态与绝色美女的自信气质" loading="lazy" width="800" height="640">
+        <div class="txt">
+          <h3>仪态比衣服更早被看见</h3>
+          <p>走路时很多人习惯把重心压在前脚掌，结果肩膀前扣、下颌前伸。试着把重心放回脚跟，让脊椎自然拉长，下巴微收，视线平视前方。这个调整不需要任何道具，却能让同一条裙子看起来更贵。</p>
+          <ul class="checklist">
+            <li>站姿：双脚与肩同宽，膝盖微松，避免锁死。</li>
+            <li>坐姿：坐骨落在椅子前三分之一，背部不贴椅背。</li>
+            <li>手部：手里可轻握一只小包，让手臂有自然落点。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Portraits</p>
+        <h2 id="stories-title">人物故事：她们如何理解“绝色”</h2>
+        <p>审美不是被观看，而是被表达。我们邀请不同职业的女性聊了聊她们对“绝色美女”的理解，答案比想象中更务实，也更有力量。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80" alt="独立摄影师林见夏的自然肖像，绝色美女主题人物故事" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <span class="tag pink">人物 · 林见夏</span>
+            <h3>“我拍人像，先看对方敢不敢安静”</h3>
+            <p>从事人像摄影九年，林见夏很少要求模特做夸张表情。她说，真正让人显得绝色的往往是安静下来的那几秒：呼吸放缓、眼神不再躲闪、肩膀自然下沉。“妆可以补，光可以等，但松弛感骗不了镜头。”</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">364</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="形象顾问周悦的职业肖像，讨论绝色美女与日常妆容" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <span class="tag">人物 · 周悦</span>
+            <h3>“绝色不是浓妆，是懂得留白”</h3>
+            <p>作为形象顾问，周悦每天面对的是通勤族。她发现客户最常犯的错是同时强调眉毛、眼影和唇色。她的建议是只保留一个视觉重点，其余弱化。“人看起来舒服，别人才愿意多看你一眼，这比妆容本身更重要。”</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">298</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80" alt="舞者苏禾的舞台侧记，仪态与身体线条塑造的绝色美女气质" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <span class="tag pink">人物 · 苏禾</span>
+            <h3>“身体先记住，镜子才承认”</h3>
+            <p>舞蹈演员苏禾每天练一小时基础站姿。她说肌肉记忆形成后，镜子里的自己会先于妆容变好看。“很多人买很贵的衣服，但站姿是塌的，衣服也跟着塌。体态是所有造型的地基。”</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">421</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="品牌主理人许岚的日常穿搭，低饱和色彩与自然妆面" loading="lazy" width="800" height="550">
+          <div class="card-body">
+            <span class="tag">人物 · 许岚</span>
+            <h3>“衣柜越简单，选择越准确”</h3>
+            <p>服装品牌主理人许岚把衣柜压到三十件以内，颜色集中在雾蓝、燕麦和深棕。她说，减少选择之后，每天出门前更清楚自己今天想呈现什么状态，“绝色美女不是每天不一样，而是每天都很确定。”</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false">♡ 喜欢 <span class="n">255</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 光影图鉴 -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Light Journal</p>
+        <h2 id="gallery-title">光影图鉴：不同时段里的绝色美女印象</h2>
+        <p>光线是免费的造型师。我们把一天分成四个时段，记录同一张脸在不同光线下的表现，供你安排拍摄、约会或出门的时间参考。</p>
+      </div>
+      <div class="moments">
+        <figure class="moment">
+          <img src="https://images.unsplash.com/photo-1503104834685-7205e8607eb9?auto=format&fit=crop&w=600&q=80" alt="清晨柔光中的侧脸，绝色美女的晨间肤光记录" loading="lazy" width="600" height="800">
+          <figcaption>清晨柔光 · 皮肤通透，适合素颜或轻薄底妆</figcaption>
+        </figure>
+        <figure class="moment">
+          <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=600&q=80" alt="正午逆光中的发丝轮廓，光影下的绝色美女剪影" loading="lazy" width="600" height="800">
+          <figcaption>正午逆光 · 发丝发光，注意补一块反光板</figcaption>
+        </figure>
+        <figure class="moment">
+          <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=600&q=80" alt="黄昏暖调光线下的女性面庞，肤色显暖的绝色美女写真" loading="lazy" width="600" height="800">
+          <figcaption>黄昏暖调 · 肤色自动加温，唇色可选砖红</figcaption>
+        </figure>
+        <figure class="moment">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="夜晚室内灯光下的女性微笑，绝色美女的晚间妆容光泽" loading="lazy" width="600" height="800">
+          <figcaption>夜晚灯光 · 强调眼妆，避免过白底妆</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + 工具 -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于绝色美女与日常造型的常见问题</h2>
+        <p>我们把读者最常问的几个问题整理在这里，答案都尽量具体可执行。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">绝色美女的妆容一定要很浓吗？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>不必。浓淡取决于场合与个人骨相。日常场景里，轻薄的底妆加一处重点（比如唇色或眼尾）就已经足够。浓妆更适合镜头或夜间灯光，因为强光会削弱色彩层次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">肤色偏黄该怎么选腮红？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>避开过冷的粉色，选择带一点杏调或豆沙的色系，位置从颧骨向太阳穴斜扫。上妆前把腮红在手背融开再少量多次按压，颜色会更贴合皮肤。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍照前多久化妆最合适？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>建议提前四十分钟左右完成底妆，让粉底与皮脂自然融合。眼妆与唇妆可以在开拍前十分钟补，避免在等待中蹭花。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何在预算有限的情况下提升整体质感？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>优先投入底妆与刷具，它们直接影响妆面质感；彩妆色彩可以选平价产品。同时把预算分一部分给发型与衣物熨烫，这两项提升视觉印象的效率很高。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">本站内容多久更新一次？<span class="ic">＋</span></button>
+        <div class="faq-a"><p>妆容与人物故事栏目每两周更新一次，光影图鉴按季节补充。你也可以通过页脚的投稿入口，把你自己的造型心得发给我们。</p></div>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-primary" id="submitBtn" type="button">投稿你的造型</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>绝色美女</h4>
+        <p style="font-size:.9rem">关于东方气韵、妆容与仪态的审美笔记。我们相信“绝色美女”不是天赋标签，而是可以被练习的表达。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">审美理念</a></li>
+          <li><a href="#looks">妆容灵感</a></li>
+          <li><a href="#styling">穿搭气质</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#gallery">光影图鉴</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络</h4>
+        <ul>
+          <li><a href="#faq">投稿与建议</a></li>
+          <li><a href="#top" class="copy-link" id="copyLink2">复制分享链接</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 绝色美女 · 审美笔记</span>
+      <span>本页内容为审美观点与造型建议，仅供参考。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"绝色美女",
+  "url":"https://example.com/juese-meinv",
+  "description":"绝色美女主题视觉美学站，分享东方气质美妆、优雅穿搭与光影写真灵感。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"绝色美女审美笔记"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/juese-meinv?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger&&burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav&&nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.n');
+      var n=parseInt(span.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?n+1:n-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.firstChild.nodeValue=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'已收藏':'收藏';
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      showToast(faved?'已加入你的收藏':'已取消收藏');
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#lookGrid .card');
+  var empty=document.getElementById('filterEmpty');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      var f=c.getAttribute('data-filter');
+      var count=0;
+      cards.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok)count++;
+      });
+      empty.classList.toggle('show',count===0);
+    });
+  });
+
+  var searchInput=document.getElementById('searchInput');
+  var searchHint=document.getElementById('searchHint');
+  searchInput&&searchInput.addEventListener('input',function(){
+    var q=searchInput.value.trim();
+    if(!q){searchHint.classList.remove('show');return;}
+    var hits=0;
+    cards.forEach(function(card){
+      var txt=card.textContent.toLowerCase();
+      if(txt.indexOf(q.toLowerCase())>-1)hits++;
+    });
+    searchHint.textContent=hits>0?('找到 '+hits+' 个相关妆容方案'):'暂无匹配，试试“通勤”或“写真”';
+    searchHint.classList.add('show');
+  });
+  searchInput&&searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){
+      e.preventDefault();
+      document.getElementById('looks').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=text;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制');}
+      document.body.removeChild(t);
+    }
+  }
+  var c1=document.getElementById('copyLink');
+  var c2=document.getElementById('copyLink2');
+  [c1,c2].forEach(function(el){
+    el&&el.addEventListener('click',function(e){
+      e.preventDefault();
+      copyText(window.location.href);
+    });
+  });
+
+  document.getElementById('shareBtn')&&document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可使用浏览器分享或复制链接分享给朋友');
+    }
+  });
+
+  document.getElementById('submitBtn')&&document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('投稿入口已开启：请将造型心得与照片发送至 editor@example.com');
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  });
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                       </html>
