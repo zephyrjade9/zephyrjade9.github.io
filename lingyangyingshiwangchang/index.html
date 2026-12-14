@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羚羊影视网_高清影视在线观看_影视资源推荐</title>
+<meta name="description" content="羚羊影视网提供高清影视在线观看与影视资源推荐，涵盖热门电影、国产剧集、纪录片与综艺精选，追求流畅播放与清晰画质体验。">
+<meta name="keywords" content="羚羊影视网,高清影视在线观看,影视资源推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2fa39b;
+  --brand-deep:#123f3d;
+  --accent:#e8a33d;
+  --ink:#152325;
+  --muted:#5b6b6d;
+  --line:#dbe6e5;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;letter-spacing:.5px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.25rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{
+  font-size:.95rem;color:var(--muted);padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:170px;padding:.45rem .7rem .45rem 2rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:.88rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,163,155,.18);}
+.search-box .icon{position:absolute;left:.7rem;color:var(--muted);font-size:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.55rem 1.1rem;border-radius:999px;border:1px solid transparent;
+  font-size:.9rem;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  background:var(--brand);color:#fff;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,111,107,.28);}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand);}
+.btn.ghost:hover{background:rgba(31,111,107,.08);box-shadow:none;}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;color:var(--brand);cursor:pointer;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,var(--brand-2));
+  color:#f2fbf9;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(232,163,61,.28),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p.lead{font-size:1.02rem;color:#d5ece9;max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  font-size:.82rem;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.hero-media{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.4rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.82rem;color:#b9d9d5;}
+
+/* section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:44em;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);
+  font-weight:700;margin-bottom:.5rem;text-transform:uppercase;
+}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(18,63,61,.14);border-color:rgba(47,163,155,.45);}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#d8e7e5;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .badge{
+  position:absolute;left:.7rem;top:.7rem;font-size:.72rem;padding:.2rem .6rem;
+  border-radius:999px;background:rgba(18,63,61,.82);color:#fff;letter-spacing:.5px;
+}
+.card .body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card .body p{color:var(--muted);font-size:.92rem;flex:1;}
+.meta{font-size:.78rem;color:#8399 9b;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.card .actions{display:flex;gap:.8rem;align-items:center;margin-top:.6rem;}
+.link-more{color:var(--brand);font-size:.88rem;font-weight:600;border-bottom:1px dashed var(--brand-2);}
+.link-more:hover{color:var(--brand-2);}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  font-family:inherit;font-size:.85rem;cursor:pointer;
+  padding:.4rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:1.2rem 0;display:none;}
+
+/* feature / about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.media-frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 38px rgba(18,63,61,.12);}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem;}
+.feature-list li{display:flex;gap:.75rem;font-size:.94rem;color:var(--muted);}
+.feature-list .dot{
+  flex:none;width:24px;height:24px;border-radius:8px;
+  background:rgba(47,163,155,.15);color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.feature-list strong{color:var(--ink);}
+
+/* list rows / articles */
+.article-list{display:grid;gap:1.1rem;}
+.article-row{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.article-row:hover{border-color:var(--brand-2);box-shadow:0 10px 24px rgba(18,63,61,.1);transform:translateX(3px);}
+.article-row .date{
+  text-align:center;border-right:1px solid var(--line);padding-right:1rem;color:var(--brand);
+}
+.article-row .date strong{display:block;font-size:1.3rem;line-height:1.2;}
+.article-row .date span{font-size:.75rem;color:var(--muted);}
+.article-row h3{margin:0 0 .2rem;font-size:1rem;}
+.article-row p{margin:0;font-size:.86rem;color:var(--muted);}
+.article-row .tag{font-size:.75rem;color:var(--brand);background:rgba(47,163,155,.12);padding:.2rem .6rem;border-radius:999px;white-space:nowrap;}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#e8f6f4;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:#fff;}
+.band span{font-size:.85rem;color:#bfdedb;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);padding:1rem 1.2rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:.9rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-a p{font-size:.92rem;color:var(--muted);padding-bottom:.9rem;margin:0;}
+
+/* cta */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{margin-bottom:.3rem;}
+.cta p{color:var(--muted);margin:0;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+
+/* footer */
+footer.site-footer{
+  background:var(--brand-deep);color:#c8e2df;margin-top:2rem;
+  padding:clamp(2rem,5vw,3rem) 0 1.4rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.88rem;}
+footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc0bd;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,33,34,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:150;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;color:var(--muted);}
+.modal input,.modal textarea{
+  width:100%;font-family:inherit;font-size:.9rem;padding:.6rem .8rem;border-radius:10px;
+  border:1px solid var(--line);margin-bottom:.8rem;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,163,155,.16);}
+.modal .close{
+  position:absolute;right:.9rem;top:.7rem;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--muted);
+}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;color:var(--muted);cursor:pointer;font-family:inherit;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn.active{color:#fff;background:var(--brand);border-color:var(--brand);}
+.fav-btn.active{color:#fff;background:var(--accent);border-color:var(--accent);}
+.back-top{
+  position:fixed;right:18px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;box-shadow:0 10px 22px rgba(31,111,107,.4);
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .band{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 16px 30px rgba(18,63,61,.12);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.2rem;}
+  nav.main-nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line);}
+  .search-box input{width:120px;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .article-row{grid-template-columns:64px 1fr;row-gap:.4rem;}
+  .article-row .tag{grid-column:2;justify-self:start;}
+  .article-row .date{padding-right:.7rem;}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .band{grid-template-columns:1fr 1fr;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:480px){
+  .nav-tools .btn.ghost{display:none;}
+  .band{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="羚羊影视网首页">
+      <span class="mark">羚</span>羚羊影视网
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#picks">影视推荐</a></li>
+        <li><a href="#channel">频道专区</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <span class="icon" aria-hidden="true">🔍</span>
+        <input type="search" id="navSearch" placeholder="搜索影片或专题" aria-label="搜索影片或专题">
+      </div>
+      <button class="btn ghost" type="button" id="submitBtn">投稿</button>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">羚羊影视网，畅享高清影视在线观看</h1>
+        <p class="lead">羚羊影视网以清晰画质与流畅播放为核心，聚合电影、剧集、纪录片与综艺精选内容，为影迷整理有温度的影视资源推荐，让每一次打开页面都值得期待。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多端适配</li>
+          <li>片单精选</li>
+          <li>观影指南</li>
+        </ul>
+        <p style="margin-top:1.2rem;">
+          <a class="btn" href="#picks">浏览今日片单</a>
+          <a class="btn ghost" href="#guide" style="color:#fff;border-color:rgba(255,255,255,.7);margin-left:.4rem;">查看观影指南</a>
+        </p>
+        <div class="hero-stats">
+          <div><strong>6800+</strong><span>精选片目收录</span></div>
+          <div><strong>36</strong><span>专题片单策划</span></div>
+          <div><strong>4K</strong><span>高清播放支持</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="羚羊影视网高清影厅放映场景" width="900" height="600" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- picks -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Curated Picks</span>
+        <h2 id="picksTitle">今日影视推荐</h2>
+        <p>羚羊影视网的编辑团队每日筛选题材多元的作品，从口碑长片到影像风格鲜明的新作，配合清晰的题材标签，帮助你更快找到想看的影视资源推荐。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="题材筛选">
+        <button class="chip" type="button" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="剧情">剧情</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="纪录">纪录</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="悬疑">悬疑</button>
+        <button class="chip" type="button" aria-pressed="false" data-filter="动画">动画</button>
+      </div>
+
+      <div class="grid-3" id="pickGrid">
+
+        <article class="card" data-cat="剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="剧情片《长夜微光》的光影画面" width="800" height="500" loading="lazy">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 长片</span><span>片长 118 分钟</span></div>
+            <h3>长夜微光</h3>
+            <p>以小镇灯塔为线索，讲述两代人的和解故事。羚羊影视网在播放页提供细腻的画面调色说明，适合在安静的夜晚独自观看。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>328</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#news">查看解读</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=80" alt="纪录片《山脊之上》的高原远景" width="800" height="500" loading="lazy">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 纪录片</span><span>共 6 集</span></div>
+            <h3>山脊之上</h3>
+            <p>跟随巡护队穿越高原垂直生态带，记录季节更替中的野生动植物。高清镜头下的细节，是羚羊影视网推崇的纪实之美。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>512</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#channel">进入纪录专区</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="悬疑片《回声档案》的舞台灯影氛围" width="800" height="500" loading="lazy">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 剧集</span><span>共 12 集</span></div>
+            <h3>回声档案</h3>
+            <p>一盘旧录音带牵出多年悬案，叙事在时间线上来回跳跃。羚羊影视网整理了人物关系图，方便观众对照理解剧情推进。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>446</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#news">阅读剧评</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="动画电影《星尘邮局》的复古游戏风格海报" width="800" height="500" loading="lazy">
+            <span class="badge">动画</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 动画电影</span><span>片长 96 分钟</span></div>
+            <h3>星尘邮局</h3>
+            <p>一封寄往远方的信，串联起手绘风格的城市街景。影片色彩鲜明，羚羊影视网的画质说明页标注了适合家庭观看的时段。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>289</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#guide">亲子观影建议</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="剧情剧集《海风来信》的海边取景" width="800" height="500" loading="lazy">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 剧集</span><span>共 24 集</span></div>
+            <h3>海风来信</h3>
+            <p>以海边小城为背景的群像叙事，节奏舒缓，人物关系细腻。羚羊影视网在片单中标注了适合连看的集数区间。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>671</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#channel">剧集专区</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80" alt="纪录短片《银幕背后》的摄影机特写" width="800" height="500" loading="lazy">
+            <span class="badge">纪录</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>2026 · 纪录短片</span><span>共 8 集</span></div>
+            <h3>银幕背后</h3>
+            <p>走进摄影、灯光、道具与剪辑的工作间，呈现一部影片成型的完整链条。羚羊影视网推荐给对幕后制作感兴趣的观众。</p>
+            <div class="actions">
+              <button class="like-btn" type="button" data-like>👍 <span>203</span></button>
+              <button class="fav-btn" type="button" data-fav>收藏</button>
+              <a class="link-more" href="#news">幕后花絮</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">该题材暂无收录，试试其他标签吧。</p>
+    </div>
+  </section>
+
+  <!-- channel -->
+  <section id="channel" aria-labelledby="channelTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Channels</span>
+        <h2 id="channelTitle">频道专区：按观看习惯组织片单</h2>
+        <p>羚羊影视网把内容按观看场景重新归类，不同频道各有侧重，方便在工作日夜晚、周末午后或通勤路上快速决定要看什么。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="padding:1.4rem;">
+          <h3>电影长片频道</h3>
+          <p style="color:var(--muted);font-size:.93rem;">以 90 至 150 分钟的完整叙事作品为主，覆盖剧情、悬疑与家庭题材，适合安排一个不被打扰的完整夜晚。</p>
+          <p style="margin:0;"><a class="link-more" href="#picks">浏览长片片单</a></p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>剧集连看频道</h3>
+          <p style="color:var(--muted);font-size:.93rem;">按集数区间与节奏强度分类，标注适合连看的段落，帮助观众平衡追剧节奏，避免一次性看得过于疲劳。</p>
+          <p style="margin:0;"><a class="link-more" href="#picks">查看连看建议</a></p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>纪录片频道</h3>
+          <p style="color:var(--muted);font-size:.93rem;">自然、人文与幕后制作三条线并行，画质与声轨信息展示完整，适合对影像质感有要求的观众。</p>
+          <p style="margin:0;"><a class="link-more" href="#picks">进入纪录专区</a></p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>动画与合家欢</h3>
+          <p style="color:var(--muted);font-size:.93rem;">兼顾手绘风格与三维动画，提供亲子观看时段建议与内容说明，让全家一起看时更安心。</p>
+          <p style="margin:0;"><a class="link-more" href="#guide">阅读亲子指南</a></p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>短片与影像实验</h3>
+          <p style="color:var(--muted);font-size:.93rem;">收录 5 至 30 分钟的短片与影像实验作品，适合在碎片时间观看，也适合作为影像创作者的参考样本。</p>
+          <p style="margin:0;"><a class="link-more" href="#news">查看短片资讯</a></p>
+        </div>
+        <div class="card" style="padding:1.4rem;">
+          <h3>经典重看频道</h3>
+          <p style="color:var(--muted);font-size:.93rem;">整理值得重看的老片，附上版本说明与修复信息，羚羊影视网希望在重温时保留原作的质感。</p>
+          <p style="margin:0;"><a class="link-more" href="#guide">了解版本说明</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container split">
+      <div class="media-frame">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=1000&q=80" alt="羚羊影视网观影指南中的电视与播放设备" width="1000" height="667" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Viewing Guide</span>
+        <h2 id="guideTitle">观影指南：让画质与体验同步到位</h2>
+        <p>羚羊影视网认为，好的观看体验来自内容与播放环境的匹配。我们整理了设备、网络与观看节奏方面的建议，帮助你把高清影视在线观看的质感真正发挥出来。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><div><strong>按设备选清晰度：</strong>手机端优先选择流畅档位保证连贯性，大屏电视建议使用 1080P 及以上，避免因网络波动造成频繁缓冲。</div></li>
+          <li><span class="dot">2</span><div><strong>注意音频与字幕：</strong>观看纪录片时可开启原声与双语字幕，剧情片则建议保留原文语感，配合字幕理解细微表达。</div></li>
+          <li><span class="dot">3</span><div><strong>控制连看节奏：</strong>剧集连看每两集安排一次眼部休息，选择节奏舒缓的片单作为收尾，有助于保持观看专注度。</div></li>
+          <li><span class="dot">4</span><div><strong>亲子共看准备：</strong>动画与合家欢内容可先阅读页面说明，确认题材与时长，再与孩子共同观看并交流感受。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- stats band -->
+  <section aria-label="平台数据">
+    <div class="container">
+      <div class="band">
+        <div><strong>6800+</strong><span>精选片目</span></div>
+        <div><strong>36</strong><span>专题片单</span></div>
+        <div><strong>96%</strong><span>播放流畅反馈</span></div>
+        <div><strong>24h</strong><span>内容更新巡检</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- news -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Film News</span>
+        <h2 id="newsTitle">影视资讯与观察</h2>
+        <p>羚羊影视网从片单更新、技术细节与观影趋势三个方面整理资讯，内容面向普通观众，语言尽量清晰直给。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-row">
+          <div class="date"><strong>12/03</strong><span>2026</span></div>
+          <div>
+            <h3>冬季片单更新：五十部适合夜晚观看的作品</h3>
+            <p>本期片单以室内场景与舒缓节奏为主，涵盖剧情长片与人文纪录片，羚羊影视网为每部作品补充了时长与观影时段建议。</p>
+          </div>
+          <span class="tag">片单</span>
+        </article>
+        <article class="article-row">
+          <div class="date"><strong>12/02</strong><span>2026</span></div>
+          <div>
+            <h3>播放清晰度怎么选：三种网络环境下的实用建议</h3>
+            <p>从家庭宽带到移动网络，分别说明分辨率、码率与缓冲之间的关系，帮助观众在画质与流畅之间找到平衡点。</p>
+          </div>
+          <span class="tag">技术</span>
+        </article>
+        <article class="article-row">
+          <div class="date"><strong>11/29</strong><span>2026</span></div>
+          <div>
+            <h3>纪录片镜头语言观察：细节如何被留住</h3>
+            <p>从长焦跟拍到手持记录，梳理纪录片在自然环境与城市空间中常用的镜头策略，并推荐三条值得对照观看的片目。</p>
+          </div>
+          <span class="tag">观察</span>
+        </article>
+        <article class="article-row">
+          <div class="date"><strong>11/26</strong><span>2026</span></div>
+          <div>
+            <h3>剧集连看节奏：如何避免一口气看完后的空落感</h3>
+            <p>羚羊影视网整理了连看节奏的四个小方法，包括分段收看、穿插短片与记录观后感，让追剧过程更从容。</p>
+          </div>
+          <span class="tag">方法</span>
+        </article>
+        <article class="article-row">
+          <div class="date"><strong>11/22</strong><span>2026</span></div>
+          <div>
+            <h3>经典修复版本上线，重温老片的正确打开方式</h3>
+            <p>介绍修复版本的画面比例、声轨与字幕变化，并提示观众在观看前了解版本差异，避免与记忆中的观感产生落差。</p>
+          </div>
+          <span class="tag">经典</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于羚羊影视网的浏览方式、片单更新与观看体验，这里整理了观众最常提出的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">羚羊影视网的片单多久更新一次？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>编辑团队通常每日巡检片目信息，专题片单以周为单位更新。遇到新作上线或版本调整，会在影视资讯栏目同步说明，方便观众对照。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何在站内快速找到想看的影视资源推荐？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以使用顶部搜索框输入片名或题材关键词，也可以先通过今日影视推荐的题材标签筛选，再结合片长和集数信息决定观看顺序。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">观看高清影视在线观看内容需要注意什么？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>建议根据网络状况选择合适清晰度，大屏设备保持稳定网络连接。若出现缓冲，可先切换至流畅档位，待播放稳定后再手动调高画质。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面上的收藏与点赞会保存吗？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>收藏与点赞状态会在当前浏览器会话中即时生效，用于标记你的偏好片目。刷新页面后状态可能重置，建议同时记录片名以便后续查找。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以向羚羊影视网推荐作品吗？<span class="arrow" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以。点击页面上方的投稿入口，填写片名与推荐理由即可提交。编辑团队会结合片单方向评估，合适的作品将出现在后续更新中。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta -->
+  <section aria-label="投稿与关注">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你心里的好片推荐给羚羊影视网</h2>
+          <p>无论是刚看完的纪录片，还是值得重看的经典长片，都欢迎写下来。我们会认真阅读每一条推荐理由。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" type="button" id="ctaSubmit">立即投稿</button>
+          <button class="btn ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>羚羊影视网</h3>
+        <p style="font-size:.88rem;color:#a9cbc8;max-width:26em;">专注高清影视在线观看与影视资源推荐的品牌站点，用清晰的片单组织方式，陪伴每一次认真观影。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#picks">影视推荐</a></li>
+          <li><a href="#channel">频道专区</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#faq">播放建议</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li>内容更新：2026 年 12 月 3 日</li>
+          <li>编辑团队：羚羊影视内容组</li>
+          <li>关键词：羚羊影视网 高清影视在线观看</li>
+          <li>影视资源推荐 · 观影指南</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 羚羊影视网 · 品牌官方网站</span>
+      <span>本站内容为影视资讯与片单整理展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="submitClose" aria-label="关闭">✕</button>
+    <h3 id="submitTitle">向羚羊影视网投稿</h3>
+    <p>留下片名与推荐理由，编辑团队会结合片单方向进行评估。</p>
+    <label for="subName" style="font-size:.85rem;color:var(--muted);">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：山脊之上">
+    <label for="subWhy" style="font-size:.85rem;color:var(--muted);">推荐理由</label>
+    <textarea id="subWhy" rows="3" placeholder="简单说说值得观看的原因"></textarea>
+    <button class="btn" type="button" id="submitSend">提交推荐</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* category filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#pickGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* search filter */
+  var searchInput = document.getElementById('navSearch');
+  searchInput.addEventListener('input', function(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var ok = !q || text.indexOf(q) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+    if(q){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    }
+    emptyTip.textContent = shown ? '' : '没有找到匹配的影片，换个关键词试试。';
+  });
+
+  /* like / fav */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      span.textContent = active ? (n + 1) : Math.max(0, n - 1);
+      showToast(active ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* modal submit */
+  var mask = document.getElementById('submitMask');
+  function openModal(){
+    mask.classList.add('show');
+    var n = document.getElementById('subName');
+    setTimeout(function(){ n && n.focus(); }, 60);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('ctaSubmit').addEventListener('click', openModal);
+  document.getElementById('submitClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){
+      showToast('请填写作品名称');
+      return;
+    }
+    closeModal();
+    document.getElementById('subName').value = '';
+    document.getElementById('subWhy').value = '';
+    showToast('投稿已收到，编辑团队会尽快查看');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* back top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "羚羊影视网",
+  "alternateName": "羚羊影视",
+  "url": "https://www.lingyang-film.example.com/",
+  "description": "羚羊影视网提供高清影视在线观看与影视资源推荐，涵盖电影、剧集、纪录片与综艺精选。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "羚羊影视网",
+    "description": "专注高清影视在线观看与影视资源推荐的品牌站点"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.lingyang-film.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
